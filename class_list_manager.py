@@ -17,7 +17,13 @@ def search_name(names, name):
             return True
     return False
 
-
+# Written by: Mai Albluwi (task 5)
+def names_starting_with(names, letter):
+    result = []
+    for name in names:
+        if name.startswith(letter):
+            result.append(name)
+    return result
 # ===== Each student adds her function ABOVE this line =====
 
 def main():
@@ -26,5 +32,5 @@ def main():
     # Each student calls her function here, for example:
     print("Number of names:", count_names(names))
     print("Is Lama in the list?", search_name(names, "Lama"))
-
+    print("Names starting with S:", names_starting_with(names, "S"))
 main()
