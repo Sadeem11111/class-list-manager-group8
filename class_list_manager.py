@@ -24,6 +24,13 @@ def names_starting_with(names, letter):
         if name.startswith(letter):
             result.append(name)
     return result
+    # Written by: Dana Alqahtani (task 8)
+def remove_duplicates(names):
+    result = []              # list: names without repeats
+    for name in names:       # loop: check every name
+        if name not in result:   # if: not added yet
+            result.append(name)
+    return result
 # ===== Each student adds her function ABOVE this line =====
 
 def main():
@@ -33,4 +40,5 @@ def main():
     print("Number of names:", count_names(names))
     print("Is Lama in the list?", search_name(names, "Lama"))
     print("Names starting with S:", names_starting_with(names, "S"))
+    print("Without duplicates:", remove_duplicates(names))
 main()
